@@ -1,67 +1,69 @@
 # Presenter Notes — DAYDREAM × ADAM GLOBAL (18 December 2026)
 
-Concise executive guidance for all **12 main slides** and their internal storytelling states. Available interactively inside the presentation by pressing **`N`**.
+Concise executive speaking script for all **12 main slides** and their internal storytelling states. Available inside the presentation via **`N`** (in-page drawer) or **`P`** (**Private Presenter Window** — stays hidden from clients when you share only the Slides tab in Google Meet).
 
 ---
 
-## Slide 01 — Built for your next move.
-- **What to say:** Thank the ADAM Global team for meeting today. Position this engagement not as a cosmetic site refresh, but as transforming their 100+ page WordPress presence into an intelligent digital advisory platform built around how business founders and executives actually make decisions.
-- **Prototype vs Production:** Keynote cover introducing Daydream by CreatorsBlueprint.
+## Slides 01 – 03: Intro, Understanding & Smarter Journey
 
-## Slide 02 — The expertise is already there.
-- **State 01 (Existing Homepage):** Acknowledge over 20 years of UAE presence and a substantial 100+ page site. Respect the foundation while noting multi-row top navigation friction.
-- **State 02 (Existing Accounting Page):** Show that technical content is thorough, yet laid out across long traditional pages where switching related services takes menu detours.
-- **State 03 (Global & Mobile):** Highlight mobile scaling friction and state the three core goals: *Simplify discovery*, *Support better business decisions*, and *Generate more qualified enquiries*.
+### Slide 01 — Built for your next move.
+- **State 01 (Opening Cover):** "Before we get into the proposal, I want to explain how we approached this project."
 
-## Slide 03 — A smarter customer journey.
-- **State 01 (Before):** Illustrative comparison of menu-led browsing where visitors sort across broad categories before submitting a generic form.
-- **State 02 (After):** Intent-led architecture: visitors choose *Start*, *Manage*, or *Expand*, discover tailored services, explore interactive tools or ADAM AI, and land in Zoho CRM with structured context. (Baselines validated in Discovery.)
+### Slide 02 — The expertise is already there.
+- **State 01 (Existing Homepage):** "When we looked at ADAM Global, we realised that this isn't simply about redesigning a website. ADAM Global already has an established reputation..." *(Cue: Click Next as you say "an extensive range of services")*
+- **State 02 (Existing Service Page):** "...an extensive range of services..." *(Cue: Click Next as you say "and a strong global presence")*
+- **State 03 (Existing Global & Mobile):** "...and a strong global presence. The opportunity here is to build a digital experience that truly reflects that credibility." *(Cue: Click Next to move into Slide 03)*
+
+### Slide 03 — A smarter customer journey.
+- **State 01 (Current Flow):** "Our approach at Daydream was centred around three things: simplifying the customer journey, elevating the brand's digital presence, and ultimately turning more website visitors into potential clients."
+- **State 02 (Proposed Intent Flow):** "Rather than just telling you what we envision, we've actually built interactive demonstrations to show you what that experience could look like."
+
+---
 
 ## Slide 04 — A new digital experience.
-- **State 01 (Complete Desktop Hero Showcase):** Unified 60fps desktop demonstration showing the smooth two-line headline entrance, hover ambient brand lighting shifting across all four pathways (*Start*, *Manage*, *Expand*, *Guidance*), and smooth FLIP expansion into *Start a business* options.
-- **State 02 (Dedicated Mobile Experience):** Edge-to-edge full-screen mobile recordings (390×844) showing touch hierarchy (paths first, credibility strip below, sticky Consultation & WhatsApp bar). Cycle pathway sub-clips with the buttons below the copy.
-- **State 03 (Design-Purpose Breakdown):** Annotated overview tying each hero choice to commercial outcomes.
+- **State 01 (Complete Desktop Hero Showcase):** "So here's the first thing a visitor sees when they land on the site. Instead of clicking through big menus, they just pick what they're trying to do — start, manage, or expand a business — and the right services open right in front of them."
+- **State 02 (Dedicated Mobile Experience):** "And on mobile, we didn't just shrink the desktop site down. We built it properly for phones — the main options are right at the top, your credentials sit just below, and there's a Consultation and WhatsApp button always at the bottom so it's easy to reach out."
+- **State 03 (Design-Purpose Breakdown):** "Everything on this first screen is built with purpose and intent — first, to point people in the right direction; second, to show your 24+ years of experience right away; and third, to make it easy for them to take the next step."
 
 ## Slide 05 — Credibility, brought to life.
-- **State 01 (Global Presence):** Seamless dissolve into Midnight Navy triggers adaptive dark nav; interactive map anchors Dubai HQ and distinguishes physical hubs from partner reach across 140+ countries.
-- **State 02 (Corporate Clients):** Editorial staggered floating logo reveal, crossfade rotation, and scroll cue to impact stories.
-- **State 03 (Real Impact):** Pairs six measurable milestones with independent client testimonials; selecting *50,000+ Formations* routes straight to the Setup Cost Calculator (figures subject to client sign-off).
-- **State 04 (UAE Ecosystem):** Organized government entities and free zones on desktop paired with compact swipeable 2×2 mobile galleries (formal affiliations and legacy icons confirmed in Discovery).
+- **State 01 (Global Presence):** "As you scroll down, the page shifts into dark navy for your global presence. There's an interactive map anchored on Dubai that shows your reach across more than 140 countries."
+- **State 02 (Corporate Clients):** "We show your top clients straight away, immediately building trust and reinforcing your experience in the industry."
+- **State 03 (Real Impact):** "Here we put your real numbers right alongside real client reviews. And if someone is already convinced by your track record — say they see the 50,000+ formations — there's a quick button right there to enquire about starting their own business with ADAM Global or check what it would cost based on their requirements."
+- **State 04 (UAE Ecosystem):** "Then we show the UAE government entities and free zones you work with — laid out cleanly so your local credibility stands out right away."
 
 ## Slide 06 — Information without complexity.
-- **State 01 (Before & After):** Side-by-side contrast between live Accounting page and redesigned reusable WordPress service template.
-- **State 02 (End-to-End Flow):** Smooth flow from *Manage my business* into Accounting without jarring page reloads.
-- **State 03 (Switching & Mobile):** Instant switching across Accounting, Bookkeeping, and Payroll Services (each keeping its own SEO URL), expandable progressive-disclosure details, mobile tabs, and pre-attributed *Enquire now* modals.
+- **State 01 (Before & After):** "You already have over 100 solid pages on WordPress. Looking at the Accounting page before and after, we don't throw any of that content or SEO away — we just lay it out so it's much easier to read."
+- **State 02 (End-to-End Discovery):** "Here's a quick example of how easily someone can now discover the exact service they're interested in — starting from the homepage, clicking *Manage my business*, and landing straight on Accounting without digging through menus."
+- **State 03 (Template Switching & Mobile):** "From there, they can switch straight between Accounting, Bookkeeping, and Payroll on desktop or mobile. And when they hit *Enquire Now*, the service they were looking at is already selected for them."
 
 ## Slide 07 — Make your next move.
-- **State 01 (Advisory Toolkit):** Interactive 6-tool showcase. *Important disclosure:* Business Setup Cost Calculator is live in prototype; the other 5 tools preview Deliverable 05 production workflows.
-- **State 02 (Calculator Steps):** 5-step guided flow updating the live summary alongside every answer.
-- **State 03 (Entry Points):** Same shared calculator launches from Homepage Guidance, Impact metrics, Toolkit, and ADAM AI.
-- **State 04 (Results & Carryover):** Displays transparent illustrative cost breakdown first, then carries all 5 answers forward into a 3-field enquiry. Final AED pricing schedules require ADAM Global fee sign-off.
-- **State 05 (Mobile Calculator):** Horizontal tool swipe pills + dedicated single-question mobile steps.
+- **State 01 (Advisory Toolkit):** "As visitors scroll and learn more about ADAM Global, we show them interactive tools right here that they can actually use to get started. It gets them engaged, shows them real results upfront, and naturally moves them forward to the next step. In this demo, the Setup Cost Calculator is working live, and the other five tools are previewed for the full build."
+- **State 02 (Full Calculator Journey):** "Just like the top competitors we analyzed on their cost calculators and how they work, this walks visitors through five quick steps — activity, jurisdiction, visas, workspace, and timeline."
+- **State 03 (Connected Entry Points):** "And it's the exact same calculator wherever they open it from — the homepage, your stats, the toolkit, or ADAM AI."
+- **State 04 (Results & Proposal Carryover):** "At the end, they see a clear estimate straight away without having to sign up first — and for the live site, we'll plug in your official fee structure. When they ask for a personalized proposal, all five of their answers carry over automatically, so they only put in their name, email, and phone."
+- **State 05 (Dedicated Mobile Calculator):** "On mobile, it's just as simple — easy to swipe between tools and one question at a time."
 
 ## Slide 08 — Meet ADAM AI.
-- **State 01 (Contextual Q&A):** Page-aware questions on Accounting with immediate handover to Dubai specialists.
-- **State 02 (Assistant to Calculator):** Visitor asks setup cost question -> ADAM AI explains cost drivers -> recommends and opens the shared Calculator.
-- **State 03 (Mobile Sheet):** Dedicated touch bottom sheet docked above mobile actions.
-- **State 04 (Grounded Architecture):** *Important disclosure:* Prototype answers are scripted; production ADAM AI retrieves strictly from an approved, maintainable ADAM Global knowledge base grounded in vetted docs (LLM API usage billed separately).
+- **State 01 (Contextual Service Guidance):** "Now let me go ahead and introduce you to ADAM AI — your own branded digital assistant. It knows which page the visitor is on, so on the Accounting page it suggests relevant accounting questions and can connect them straight to someone on your Dubai team."
+- **State 02 (Assistant to Calculator):** "If someone asks how much it costs to set up a company in Dubai, ADAM AI explains what affects the cost and opens the calculator right there for them."
+- **State 03 (Dedicated Mobile Sheet):** "On mobile, it slides up cleanly from the bottom so it's easy to chat on a phone."
+- **State 04 (Proposed Production Architecture):** "In this demo, the replies are scripted. For the live site, ADAM AI will only answer using ADAM Global's own approved pages, FAQs, and documents — so it stays accurate, doesn't guess, and always lets people jump straight to a human advisor or WhatsApp."
 
 ## Slide 09 — Designed to convert.
-- **State 01 (Lead Architecture):** Shows all website touchpoints converging into structured Zoho CRM records with service classification and zero repeated fields.
-- **State 02 (Insights):** Editorial layout featuring verified published ADAM Global articles (*Year-End Audit*, *2027 Business Ideas*, *VAT Cash Rules*).
-- **State 03 (Closing & Footer):** Light-to-navy closing enquiry form with preselected business objective + accordion mobile footer.
-- **State 04 (Full Overview):** Complete desktop and mobile walkthroughs from initial entrance to closing footer.
+- **State 01 (Lead Architecture):** "Everything you've seen feeds into one place. Whether someone comes from a service page, a calculator, ADAM AI, or an article, all of their details go straight into Zoho CRM and land with the right advisor — so the client never has to repeat themselves."
+- **State 02 (Insights):** "Your UAE tax and business articles sit in a much cleaner layout that makes them easier to read and helps you show up better on Google and in AI search."
+- **State 03 (Closing & Footer):** "The homepage then wraps up cleanly in dark navy with your Dubai office details, a simple enquiry form, and a well-organized footer."
+- **State 04 (Complete Overview):** "And stepping back, here's the full homepage from top to bottom on desktop and mobile so you can see how the whole thing flows together."
 
 ## Slide 10 — What we will deliver.
-- **Talking Points:** Click each row to highlight deliverables totaling **AED 90,000**. Explain why keeping WordPress saves CMS redevelopment cost while giving ADAM Global's IT team full ownership, EN/AR RTL support, booking calendar sync, WhatsApp handover, 6 tools, ADAM AI, Zoho CRM, SEO/AEO/Looker Studio, and 3 months post-launch maintenance. Third-party API, CRM, plugin, and hosting fees remain separate.
+- **State 01 (9 Workstreams):** "Here's everything included in the project, broken down into nine clear areas — starting with the full 100+ page audit and custom desktop and mobile design, through to rebuilding everything on WordPress so your team stays in full control, in both English and Arabic. It also covers restructuring your content, building all six tools, ADAM AI, Zoho CRM and WhatsApp lead routing, SEO and AI search optimization, plus testing, team training, and three months of support after launch."
 
 ## Slide 11 — From vision to reality.
-- **State 01 (12-Week Roadmap):** Six overlapping phases across 12 weeks followed by 3 months of included post-launch support (assuming 3-working-day review turnaround).
-- **State 02 (Continuous Loop):** *Measure -> Understand -> Improve -> Validate -> Repeat* across 8 core metrics (no fabricated baselines).
-- **State 03 (Client Inputs):** Practical kickoff checklist covering WordPress/hosting access, Search Console/GA4, brand assets, official fee rules, AI sources, Zoho CRM logic, and Arabic sign-off.
+- **State 01 (12-Week Roadmap):** "In terms of timeline, the whole build takes 12 weeks across six phases — starting with discovery and design, moving into WordPress development, the tools, AI, CRM, and content migration, and wrapping up with testing, training, and launch, followed by three months of included support."
+- **State 02 (Continuous Loop):** "And we don't just launch and disappear. With tracking and dashboards set up, we keep an eye on how people use the site, fix any drop-offs, and check lead quality with your sales team."
 
 ## Slide 12 — Our next chapter.
-- **State 01:** Standard project investment: **AED 90,000**.
-- **State 02:** Fixed preferred partnership discount: **AED 10,000** in recognition of our ongoing relationship.
-- **State 03:** Animated transition to **AED 80,000** final one-time investment (excl. 5% VAT), structured 40% Kickoff (AED 32,000) / 20% Design (AED 16,000) / 20% Staging (AED 16,000) / 20% Go-Live (AED 16,000), pending client confirmation.
-- **State 04:** Keynote close: *"Your expertise. A smarter digital experience. Let's build your next move together."*
+- **State 01 (Standard Investment — AED 90,000):** "Putting all nine deliverables together — the design, WordPress build, six tools, ADAM AI, Zoho CRM, SEO, and three months of support — the standard one-time price is **AED 90,000**."
+- **State 02 (Partnership Discount — 10%):** "Because of our existing partnership and wanting to build a long, healthy, lasting relationship with ADAM Global, we're offering a **10%** preferred partnership discount."
+- **State 03 (Final Investment — AED 81,000):** "So the final one-time investment comes to **AED 81,000**, split across four simple milestones: 40% at kickoff, 20% once design is approved, 20% when the staging site is ready for testing, and the last 20% when we go live."
+- **State 04 (Keynote Close):** "At Daydream, our motto is simple — you dream it, we build it. You bring over two decades of expertise, and we'll build the digital experience that matches it. Let's build your next move together — thank you, and happy to open it up for any questions."

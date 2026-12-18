@@ -470,6 +470,41 @@ body {
   margin: 0;
 }
 
+.notes-block p + p {
+  margin-top: 8px;
+}
+
+.notes-click-cue {
+  margin-top: 10px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: rgba(6, 78, 245, 0.16);
+  border: 1px solid rgba(107, 153, 255, 0.35);
+  color: #b9d0ff;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.notes-popout-btn {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(107, 153, 255, 0.35);
+  background: rgba(6, 78, 245, 0.16);
+  color: var(--pure-white);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.notes-popout-btn:hover {
+  background: var(--blueprint);
+  border-color: var(--blueprint);
+}
+
 .slide-index-modal {
   position: fixed;
   inset: 0;
@@ -1560,20 +1595,6 @@ body {
   color: var(--dream-ink);
 }
 
-.scope-total-row td {
-  padding: 16px 12px 0;
-  font-family: var(--font-display);
-  font-size: 18px;
-  font-weight: 800;
-  color: var(--dream-ink);
-  border-top: 2px solid var(--dream-ink);
-}
-
-.scope-total-row td:last-child {
-  color: var(--blueprint);
-  font-size: 22px;
-}
-
 .deliverable-detail-panel {
   padding: 26px 28px;
   border-radius: 12px;
@@ -1634,7 +1655,7 @@ body {
 }
 
 /* ==========================================================================
-   SLIDE 11 — From Vision to Reality (Roadmap, Loop, Inputs)
+   SLIDE 11 — From Vision to Reality (Roadmap & Loop)
    ========================================================================== */
 
 .roadmap-gantt {
@@ -1753,33 +1774,6 @@ body {
   font-family: var(--font-display);
   font-size: 13.5px;
   font-weight: 600;
-}
-
-.inputs-checklist {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.input-item {
-  padding: 20px 22px;
-  border-radius: 10px;
-  background: var(--pure-white);
-  border: 1px solid var(--cream-line);
-}
-
-.input-item strong {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 15px;
-  margin-bottom: 6px;
-}
-
-.input-item p {
-  margin: 0;
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--neutral-muted);
 }
 
 /* ==========================================================================

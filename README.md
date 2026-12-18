@@ -36,11 +36,12 @@ Double-click `index.html` directly from File Explorer. Local videos and fallback
 | `R` | Replay the active demonstration video from the start |
 | `F` | Enter or exit full-screen presentation mode |
 | `N` | Open or close live Presenter Notes drawer |
+| `P` | Open Private Presenter Window (stays hidden when sharing only the Slides tab in Google Meet) |
 | `G` | Open 12-slide quick overview jumper |
 
 ---
 
 ## Commercial Summary (Verified)
 - **Standard Project Investment (9 Deliverables):** AED 90,000
-- **Preferred Partnership Discount:** AED 10,000
-- **Final Partnership Investment:** **AED 80,000** (one-time fee, exclusive of 5% VAT and third-party API/licence/CRM/hosting charges)
+- **Preferred Partnership Discount:** 10%
+- **Final Partnership Investment:** **AED 81,000** (one-time fee; third-party API/licence/CRM/hosting charges separate)
