@@ -6,6 +6,16 @@
 
 ---
 
+## Interactive Web Presentation & PDF Version
+- **Interactive Deck:** Open `index.html` (all 36 interactive desktop & mobile videos, live step-by-step tabs, and interactive deliverables breakdown).
+- **Static PDF:** Open [ADAM-Global-Proposal.pdf](ADAM-Global-Proposal.pdf) (32-page 16:9 widescreen export covering all slides and key tabs), or click the **Download PDF** button in the bottom dock of `index.html`.
+
+### Publishing as a Shareable Web Link
+1. **GitHub Pages:** In GitHub repository **Settings → Pages**, set Source to **Deploy from a branch** (`main` / `/(root)`) and save.
+2. **Vercel:** Import `Creatorsblueprint/ADAM-Global-Final-Proposal` as a static site (Output Directory: `.`, no build command required).
+
+---
+
 ## Offline Launch Instructions
 
 This package contains all fonts, SVG brand assets, live-site comparison screenshots, and locally encoded H.264 MP4 recordings so it works completely offline without internet access.
@@ -24,7 +34,7 @@ Double-click `index.html` directly from File Explorer. Local videos and fallback
 
 ---
 
-## Presenter Keyboard Controls
+## Navigation Keyboard Controls
 
 | Key | Action |
 |---|---|
@@ -35,8 +45,6 @@ Double-click `index.html` directly from File Explorer. Local videos and fallback
 | `Space` | Play or pause the active demonstration video |
 | `R` | Replay the active demonstration video from the start |
 | `F` | Enter or exit full-screen presentation mode |
-| `N` | Open or close live Presenter Notes drawer |
-| `P` | Open Private Presenter Window (stays hidden when sharing only the Slides tab in Google Meet) |
 | `G` | Open 12-slide quick overview jumper |
 
 ---

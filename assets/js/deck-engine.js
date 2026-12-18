@@ -8,7 +8,6 @@
     slideIdx: 0,
     subIdx: 0,
     slides: [],
-    notesOpen: false,
     indexOpen: false,
     idleTimer: null,
   };
@@ -24,26 +23,12 @@
     btnNext: document.getElementById('btn-next'),
     btnPlayPause: document.getElementById('btn-play-pause'),
     btnReplay: document.getElementById('btn-replay'),
-    btnNotes: document.getElementById('btn-notes'),
-    btnPresenter: document.getElementById('btn-presenter'),
     btnFullscreen: document.getElementById('btn-fullscreen'),
     btnIndex: document.getElementById('btn-index'),
-    notesDrawer: document.getElementById('notes-drawer'),
-    notesClose: document.getElementById('notes-close'),
-    notesSlideTitle: document.getElementById('notes-slide-title'),
-    notesBody: document.getElementById('notes-body'),
     indexModal: document.getElementById('slide-index-modal'),
     indexGrid: document.getElementById('slide-index-grid'),
     indexClose: document.getElementById('index-close'),
   };
-
-  const SYNC_CHANNEL_NAME = 'adam-global-deck-sync';
-  const STORAGE_STATE_KEY = 'adam-global-deck-state';
-  const STORAGE_CMD_KEY = 'adam-global-deck-cmd';
-  const syncChannel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel(SYNC_CHANNEL_NAME) : null;
-  let presenterWin = null;
-  let lastHandledCmdId = '';
-  let stateSeq = 0;
 
   function pad2(n) {
     return String(n).padStart(2, '0');
@@ -145,74 +130,6 @@
     updatePlayPauseIcon();
   }
 
-  function broadcastDeckState() {
-    const activeSlide = state.slides[state.slideIdx];
-    if (!activeSlide) return;
-    const totalStates = getMaxStatesForSlide(activeSlide);
-    const vids = getActiveVideosInSlide(activeSlide, state.subIdx);
-    const hasVideo = vids.length > 0;
-    const isPlaying = hasVideo && vids.some((v) => !v.paused && !v.ended);
-    const payload = {
-      type: 'DECK_STATE',
-      msgId: `state-${Date.now()}-${++stateSeq}`,
-      slideIdx: state.slideIdx,
-      subIdx: state.subIdx,
-      totalSlides: state.slides.length,
-      totalStates,
-      hasVideo,
-      isPlaying,
-      ts: Date.now(),
-    };
-    if (syncChannel) {
-      try { syncChannel.postMessage(payload); } catch (_) {}
-    }
-    if (presenterWin && !presenterWin.closed) {
-      try { presenterWin.postMessage(payload, '*'); } catch (_) {}
-    }
-    try { localStorage.setItem(STORAGE_STATE_KEY, JSON.stringify(payload)); } catch (_) {}
-  }
-
-  function handleSyncMessage(msg) {
-    if (!msg || typeof msg !== 'object') return;
-    if (msg.type === 'REQUEST_STATE') {
-      broadcastDeckState();
-      return;
-    }
-    if (msg.type === 'CMD') {
-      if (msg.msgId) {
-        if (msg.msgId === lastHandledCmdId) return;
-        lastHandledCmdId = msg.msgId;
-      }
-      switch (msg.action) {
-        case 'next': stepNext(); break;
-        case 'prev': stepPrev(); break;
-        case 'nextSlide': nextMainSlide(); break;
-        case 'prevSlide': prevMainSlide(); break;
-        case 'goto': goTo(Number(msg.slideIdx || 0), Number(msg.subIdx || 0)); break;
-        case 'playPause': togglePlayPause(); break;
-        case 'replay': replayActiveVideo(); break;
-      }
-    }
-  }
-
-  function openPresenterWindow() {
-    toggleNotes(false);
-    if (presenterWin && !presenterWin.closed) {
-      presenterWin.focus();
-      broadcastDeckState();
-      return;
-    }
-    presenterWin = window.open(
-      'presenter.html',
-      'AdamGlobalPresenterView',
-      'width=560,height=800,menubar=no,toolbar=no,location=no,status=no,resizable=yes,scrollbars=yes'
-    );
-    if (presenterWin) {
-      setTimeout(broadcastDeckState, 250);
-      setTimeout(broadcastDeckState, 700);
-    }
-  }
-
   function updatePlayPauseIcon() {
     const activeSlide = state.slides[state.slideIdx];
     const vids = getActiveVideosInSlide(activeSlide, state.subIdx);
@@ -231,8 +148,6 @@
         ? '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>'
         : '<svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7,5 19,12 7,19"/></svg>';
     }
-
-    broadcastDeckState();
   }
 
   function applySlideStateDOM() {
@@ -302,7 +217,6 @@
     els.btnNext.disabled =
       state.slideIdx === state.slides.length - 1 && state.subIdx === totalStates - 1;
 
-    renderPresenterNotes();
     syncIndexCards();
     syncMediaPlayback();
   }
@@ -403,51 +317,6 @@
     } else {
       document.exitFullscreen?.().catch(() => {});
     }
-  }
-
-  function renderPresenterNotes() {
-    const slideData = window.PROPOSAL_DATA?.slides?.[state.slideIdx];
-    if (!slideData) return;
-    const stateNote =
-      slideData.notes.states[state.subIdx] || slideData.notes.states[0];
-    const sayParagraphs = stateNote.say
-      .split('\n\n')
-      .map((para) => `<p>${para}</p>`)
-      .join('');
-    const stepHeading = stateNote.stepLabel
-      ? `Presenter Script (Step ${state.subIdx + 1}: ${stateNote.stepLabel})`
-      : `Presenter Script (Step ${state.subIdx + 1})`;
-    const clickCueHtml = stateNote.clickCue
-      ? `<div class="notes-click-cue"><strong>Next cue:</strong> ${stateNote.clickCue}</div>`
-      : '';
-    els.notesSlideTitle.textContent = `Slide ${pad2(slideData.id)}: ${slideData.title}`;
-    els.notesBody.innerHTML = `
-      <button type="button" class="notes-popout-btn" id="notes-popout-btn">Open Private Presenter Window (P)</button>
-      <div class="notes-block">
-        <h4>Slide Purpose</h4>
-        <p>${slideData.notes.summary}</p>
-      </div>
-      <div class="notes-block">
-        <h4>${stepHeading}</h4>
-        ${sayParagraphs}
-        ${clickCueHtml}
-      </div>
-      <div class="notes-block">
-        <h4>Demonstrated Prototype vs Production Scope</h4>
-        <p><strong>Shown:</strong> ${stateNote.demonstrated}<br/><strong>Production:</strong> ${stateNote.production}</p>
-      </div>
-      <div class="notes-block">
-        <h4>Commercial Benefit</h4>
-        <p>${stateNote.benefit}</p>
-      </div>
-    `;
-    document.getElementById('notes-popout-btn')?.addEventListener('click', openPresenterWindow);
-  }
-
-  function toggleNotes(forceState) {
-    state.notesOpen = typeof forceState === 'boolean' ? forceState : !state.notesOpen;
-    els.notesDrawer.classList.toggle('is-open', state.notesOpen);
-    els.btnNotes.classList.toggle('is-active-toggle', state.notesOpen);
   }
 
   function toggleIndexModal(forceState) {
@@ -623,7 +492,6 @@
 
     if (e.key === 'Escape') {
       if (state.indexOpen) { toggleIndexModal(false); return; }
-      if (state.notesOpen) { toggleNotes(false); return; }
       return;
     }
 
@@ -660,16 +528,6 @@
         e.preventDefault();
         toggleFullscreen();
         break;
-      case 'n':
-      case 'N':
-        e.preventDefault();
-        toggleNotes();
-        break;
-      case 'p':
-      case 'P':
-        e.preventDefault();
-        openPresenterWindow();
-        break;
       case 'g':
       case 'G':
         e.preventDefault();
@@ -689,19 +547,6 @@
     els.btnNext?.addEventListener('click', stepNext);
     els.btnPlayPause?.addEventListener('click', togglePlayPause);
     els.btnReplay?.addEventListener('click', replayActiveVideo);
-    els.btnNotes?.addEventListener('click', () => toggleNotes());
-    els.btnPresenter?.addEventListener('click', openPresenterWindow);
-    els.notesClose?.addEventListener('click', () => toggleNotes(false));
-
-    if (syncChannel) {
-      syncChannel.addEventListener('message', (e) => handleSyncMessage(e.data));
-    }
-    window.addEventListener('message', (e) => handleSyncMessage(e.data));
-    window.addEventListener('storage', (e) => {
-      if (e.key === STORAGE_CMD_KEY && e.newValue) {
-        try { handleSyncMessage(JSON.parse(e.newValue)); } catch (_) {}
-      }
-    });
     els.btnFullscreen?.addEventListener('click', toggleFullscreen);
     els.btnIndex?.addEventListener('click', () => toggleIndexModal());
     els.indexClose?.addEventListener('click', () => toggleIndexModal(false));

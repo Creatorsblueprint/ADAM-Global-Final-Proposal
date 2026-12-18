@@ -1550,8 +1550,9 @@
 
       <span class="chrome-divider"></span>
 
-      <button type="button" id="btn-notes" class="chrome-btn" title="Presenter notes (N)">N</button>
-      <button type="button" id="btn-presenter" class="chrome-btn" title="Open Private Presenter Window for Google Meet (P)">P</button>
+      <a id="btn-download-pdf" class="chrome-btn" href="ADAM-Global-Proposal.pdf" download="DAYDREAM-x-ADAM-Global-Proposal.pdf" title="Download PDF version">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </a>
       <button type="button" id="btn-index" class="chrome-btn" title="All 12 slides (G)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
       </button>
@@ -1559,18 +1560,6 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
       </button>
     </nav>
-
-    <!-- Presenter Notes Drawer -->
-    <aside id="notes-drawer" class="notes-drawer" aria-label="Presenter Notes">
-      <div class="notes-drawer__head">
-        <div>
-          <span class="notes-drawer__kicker">Presenter Notes</span>
-          <div id="notes-slide-title" style="font-family: var(--font-display); font-weight: 700; font-size: 16px; margin-top: 2px;"></div>
-        </div>
-        <button type="button" id="notes-close" class="chrome-btn" title="Close notes (Esc)">&#10005;</button>
-      </div>
-      <div id="notes-body" class="notes-drawer__body"></div>
-    </aside>
 
     <!-- 12-Slide Overview Modal -->
     <div id="slide-index-modal" class="slide-index-modal" role="dialog" aria-modal="true" aria-label="Jump to slide">
